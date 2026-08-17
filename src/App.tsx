@@ -16,6 +16,7 @@ function App() {
   return (
     <>
       <div className="noise-layer" />
+      <div className="technical-grid" />
       <BackgroundGlow />
       <CustomCursor />
       
